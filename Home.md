@@ -1,0 +1,1 @@
+The Barcelona Vocabulary Questionnaire (BVQ) is a vocabulary checklist aimed a estimating the size and contents of the lexicon during the first three years of life in Catalan/Spanish bilingual populations.
